@@ -1,0 +1,1431 @@
+<!DOCTYPE html>
+<html lang="ar" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAROZZ SNKRZ | متجر الكوتشيهات</title>
+  <meta name="description" content="MAROZZ SNKRZ — كوتشيهات ستريت وير بجودة عالية، معاينة قبل الاستلام، وشحن لجميع محافظات مصر.">
+  <meta name="theme-color" content="#070707">
+  <meta name="robots" content="index,follow">
+
+  <!-- Open Graph / Social Share Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MAROZZ SNKRZ | Sneaker Store">
+  <meta property="og:description" content="كوتشيهات ستريت وير بجودة عالية — شحن لكل محافظات مصر ومعاينة قبل الاستلام.">
+  <meta property="og:url" content="">
+  <meta property="og:image" content="">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MAROZZ SNKRZ | Sneaker Store">
+  <meta name="twitter:description" content="كوتشيهات ستريت وير — اطلب مباشرة عبر واتساب.">
+  <meta name="twitter:image" content="">
+
+  <!-- Favicon (Angular White M + Red Lightning Bolt) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23070707%27/%3E%3Cpath%20d%3D%27M10%2050%20L10%2014%20L22%2014%20L32%2034%20L42%2014%20L54%2014%20L54%2050%20L44%2050%20L44%2029%20L34%2048%20L30%2048%20L20%2029%20L20%2050%20Z%27%20fill%3D%27%23FFFFFF%27/%3E%3Cpolygon%20points%3D%2736%2C4%2023%2C31%2032%2C31%2027%2C60%2044%2C26%2034%2C26%27%20fill%3D%27%23E10600%27%20stroke%3D%27%23070707%27%20stroke-width%3D%271.5%27/%3E%3C/svg%3E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Schema.org SEO -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Store", "name": "MAROZZ SNKRZ", "description": "متجر كوتشيهات ستريت وير في مصر — شحن لكل المحافظات ومعاينة قبل الاستلام.", "areaServed": "EG", "currenciesAccepted": "EGP", "paymentAccepted": "Cash, InstaPay, Vodafone Cash"}</script>
+
+  <style id="core-css">
+:root {
+  --bg: #070707;
+  --bg-elev: #111111;
+  --bg-card: #141414;
+  --border: #262626;
+  --text: #FFFFFF;
+  --text-muted: #A3A3A3;
+  --accent: #E10600;
+  --accent-hover: #FF1E17;
+  --accent-soft: rgba(225, 6, 0, 0.14);
+  --success: #16A34A;
+  --warn: #F59E0B;
+  --radius: 14px;
+  --radius-sm: 10px;
+  --shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+  --header-h: 68px;
+  --font-ar: 'Cairo', system-ui, -apple-system, sans-serif;
+  --font-en: 'Oswald', 'Cairo', system-ui, sans-serif;
+}
+[data-theme="light"] {
+  --bg: #FAFAFA;
+  --bg-elev: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --border: #E5E5E5;
+  --text: #0A0A0A;
+  --text-muted: #525252;
+  --accent: #E10600;
+  --accent-hover: #C20500;
+  --accent-soft: rgba(225, 6, 0, 0.09);
+  --shadow: 0 14px 36px rgba(0, 0, 0, 0.08);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-ar);
+  line-height: 1.55;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+body[dir="ltr"] { font-family: var(--font-en); letter-spacing: 0.2px; }
+body[dir="ltr"] p, body[dir="ltr"] input, body[dir="ltr"] select, body[dir="ltr"] textarea { font-family: 'Cairo', system-ui, sans-serif; letter-spacing: 0; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: none; }
+img { display: block; max-width: 100%; }
+.container { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 18px; }
+
+/* Announcement */
+.announce {
+  background: var(--accent);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+  padding: 7px 14px;
+  letter-spacing: 0.2px;
+}
+
+/* Header */
+.site-header {
+  position: sticky; top: 0; z-index: 60;
+  background: rgba(7, 7, 7, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  height: var(--header-h);
+}
+[data-theme="light"] .site-header { background: rgba(255, 255, 255, 0.94); }
+.header-inner {
+  height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.brand { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+.brand-logo { width: 40px; height: 40px; border-radius: 10px; overflow: hidden; display: grid; place-items: center; background: #070707; border: 1px solid #262626; }
+.brand-logo img { width: 100%; height: 100%; object-fit: cover; }
+.brand-text { display: flex; flex-direction: column; line-height: 1; }
+.brand-name { font-family: var(--font-en); font-size: 20px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; }
+.brand-sub { font-size: 10px; color: var(--accent); font-weight: 800; letter-spacing: 1.5px; margin-top: 3px; }
+.nav-links { display: none; gap: 22px; align-items: center; font-size: 14px; font-weight: 700; }
+.nav-links a { color: var(--text-muted); transition: 0.2s; }
+.nav-links a:hover { color: var(--text); }
+@media (min-width: 900px) { .nav-links { display: flex; } }
+.header-actions { display: flex; align-items: center; gap: 8px; }
+.icon-btn {
+  width: 38px; height: 38px; border-radius: 10px;
+  border: 1px solid var(--border); background: var(--bg-elev);
+  display: inline-flex; align-items: center; justify-content: center;
+  position: relative; transition: 0.2s; font-size: 13px; font-weight: 800;
+}
+.icon-btn:hover { border-color: var(--accent); color: var(--accent); }
+.badge-count {
+  position: absolute; top: -5px; inset-inline-end: -5px;
+  min-width: 19px; height: 19px; padding: 0 5px;
+  background: var(--accent); color: #fff; font-size: 11px; font-weight: 800;
+  border-radius: 999px; display: grid; place-items: center;
+}
+
+/* Hero */
+.hero {
+  position: relative; overflow: hidden;
+  border-bottom: 1px solid var(--border);
+  background:
+    radial-gradient(circle at 80% 25%, rgba(225, 6, 0, 0.20), transparent 44%),
+    radial-gradient(circle at 12% 85%, rgba(255, 255, 255, 0.05), transparent 36%),
+    var(--bg);
+}
+.hero-inner {
+  display: grid; grid-template-columns: 1fr; gap: 28px;
+  padding: 42px 0 46px; align-items: center;
+}
+@media (min-width: 880px) {
+  .hero-inner { grid-template-columns: 1.15fr 0.85fr; padding: 62px 0; }
+}
+.hero-kicker {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--accent-soft); color: var(--accent);
+  border: 1px solid rgba(225, 6, 0, 0.35);
+  padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 800;
+  margin-bottom: 16px;
+}
+.hero-title {
+  font-family: var(--font-en); font-size: clamp(34px, 6vw, 60px);
+  font-weight: 700; line-height: 1.08; letter-spacing: 0.5px; margin-bottom: 14px;
+}
+body[dir="rtl"] .hero-title { font-family: var(--font-ar); font-weight: 900; line-height: 1.2; letter-spacing: 0; }
+.hero-title span { color: var(--accent); }
+.hero-desc { color: var(--text-muted); font-size: 16px; max-width: 540px; margin-bottom: 24px; }
+.hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 12px 22px; border-radius: var(--radius-sm); font-weight: 800; font-size: 14px;
+  transition: 0.2s; border: 1px solid transparent;
+}
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); }
+.btn-outline { border-color: var(--border); background: var(--bg-elev); color: var(--text); }
+.btn-outline:hover { border-color: var(--text); }
+.btn-wa { background: #16A34A; color: #fff; }
+.btn-wa:hover { background: #15803D; }
+.btn-sm { padding: 8px 14px; font-size: 13px; }
+.hero-stats { display: flex; flex-wrap: wrap; gap: 22px; border-top: 1px solid var(--border); padding-top: 18px; }
+.stat strong { display: block; font-family: var(--font-en); font-size: 22px; font-weight: 700; }
+.stat span { font-size: 12px; color: var(--text-muted); }
+.hero-visual {
+  position: relative; border-radius: 20px; border: 1px solid var(--border);
+  background: #0B0B0B; aspect-ratio: 4 / 3; overflow: hidden;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: var(--shadow);
+}
+.hero-visual img { width: 100%; height: 100%; object-fit: cover; }
+.hero-bolt-bg {
+  position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(-35deg, rgba(255,255,255,0.02) 0 12px, transparent 12px 24px);
+}
+.hero-badge-float {
+  position: absolute; bottom: 14px; inset-inline-start: 14px;
+  background: rgba(7,7,7,0.88); color: #fff; border: 1px solid var(--accent);
+  padding: 7px 14px; border-radius: 999px; font-size: 12px; font-weight: 800;
+}
+
+/* Trust Strip */
+.trust-strip {
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-elev);
+}
+.trust-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; padding: 18px 0;
+}
+@media (min-width: 780px) { .trust-grid { grid-template-columns: repeat(4, 1fr); } }
+.trust-item { display: flex; align-items: center; gap: 10px; font-size: 13px; }
+.trust-item .ti-ico {
+  width: 36px; height: 36px; border-radius: 10px; flex-shrink: 0;
+  background: var(--accent-soft); color: var(--accent);
+  display: grid; place-items: center; font-size: 17px;
+}
+.trust-item strong { display: block; font-size: 13px; }
+.trust-item small { display: block; color: var(--text-muted); font-size: 11px; }
+
+/* Sections */
+.section { padding: 48px 0; }
+.section-head {
+  display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between;
+  gap: 14px; margin-bottom: 22px;
+}
+.section-title { font-size: 26px; font-weight: 900; display: flex; align-items: center; gap: 10px; }
+.section-title::before { content: ""; width: 5px; height: 26px; background: var(--accent); border-radius: 4px; display: inline-block; }
+.section-sub { color: var(--text-muted); font-size: 14px; }
+
+/* Filters */
+.filters-bar {
+  background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 14px; display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px;
+}
+.filter-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chip {
+  padding: 7px 14px; border-radius: 999px; border: 1px solid var(--border);
+  font-size: 13px; font-weight: 700; color: var(--text-muted); background: var(--bg);
+  transition: 0.2s;
+}
+.chip.active, .chip:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+.search-input, .select-input {
+  background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-sm);
+  padding: 9px 12px; font-size: 13px; outline: none; transition: 0.2s;
+}
+.search-input { flex: 1; min-width: 190px; }
+.search-input:focus, .select-input:focus { border-color: var(--accent); }
+
+/* Product Grid */
+.products-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px;
+}
+@media (min-width: 780px) { .products-grid { grid-template-columns: repeat(3, 1fr); gap: 20px; } }
+@media (min-width: 1120px) { .products-grid { grid-template-columns: repeat(4, 1fr); } }
+.card {
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);
+  overflow: hidden; display: flex; flex-direction: column; transition: 0.22s;
+}
+.card:hover { border-color: var(--accent); transform: translateY(-3px); box-shadow: var(--shadow); }
+.card-media {
+  position: relative; aspect-ratio: 1 / 1; overflow: hidden;
+  display: flex; align-items: center; justify-content: center; cursor: pointer;
+}
+.card-media.bg-dark { background: #0A0A0A; }
+.card-media.bg-white { background: #FFFFFF; }
+.card-media.bg-cover { background: #0A0A0A; }
+.card-media img { width: 100%; height: 100%; object-fit: cover; transition: 0.35s; }
+.card-media.bg-dark img.contain, .card-media.bg-white img.contain { object-fit: contain; padding: 10px; }
+.card:hover .card-media img { transform: scale(1.04); }
+.card-badges {
+  position: absolute; top: 10px; inset-inline-start: 10px;
+  display: flex; flex-direction: column; gap: 5px; z-index: 2;
+}
+.pill {
+  padding: 3px 9px; border-radius: 6px; font-size: 10px; font-weight: 900;
+  text-transform: uppercase; letter-spacing: 0.4px; width: fit-content;
+}
+.pill-red { background: var(--accent); color: #fff; }
+.pill-dark { background: rgba(7,7,7,0.88); color: #fff; border: 1px solid rgba(255,255,255,0.2); }
+.pill-sold { background: #404040; color: #fff; }
+.wish-btn {
+  position: absolute; top: 10px; inset-inline-end: 10px; z-index: 2;
+  width: 34px; height: 34px; border-radius: 50%;
+  background: rgba(7,7,7,0.72); color: #fff; border: 1px solid rgba(255,255,255,0.18);
+  display: grid; place-items: center; font-size: 16px; transition: 0.2s;
+}
+.wish-btn.active { color: #FF1E17; background: #fff; }
+.card-body { padding: 12px; display: flex; flex-direction: column; flex: 1; gap: 8px; }
+.card-brand { font-family: var(--font-en); font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; }
+.card-title { font-family: var(--font-en); font-size: 16px; font-weight: 700; line-height: 1.25; cursor: pointer; }
+.card-price-row { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.price-now { font-size: 17px; font-weight: 900; color: var(--accent); }
+.price-old { font-size: 13px; color: var(--text-muted); text-decoration: line-through; }
+.card-sizes { display: flex; flex-wrap: wrap; gap: 4px; }
+.sz-mini {
+  min-width: 28px; height: 26px; padding: 0 5px; font-size: 11px; font-weight: 800;
+  border-radius: 6px; border: 1px solid var(--border); background: var(--bg);
+  transition: 0.15s;
+}
+.sz-mini.active, .sz-mini:hover { background: var(--text); color: var(--bg); border-color: var(--text); }
+.card-actions { display: grid; grid-template-columns: 1fr auto; gap: 6px; margin-top: auto; padding-top: 4px; }
+@media (max-width: 480px) {
+  .products-grid { gap: 10px; }
+  .card-title { font-size: 14px; }
+  .card-body { padding: 10px; }
+  .price-now { font-size: 15px; }
+  .btn-sm { padding: 8px 10px; font-size: 12px; }
+}
+
+/* Reviews & FAQ */
+.reviews-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+@media (min-width: 760px) { .reviews-grid { grid-template-columns: repeat(3, 1fr); } }
+.review-card {
+  background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 18px; display: flex; flex-direction: column; gap: 10px;
+}
+.stars { color: #F59E0B; font-size: 15px; letter-spacing: 2px; }
+.review-meta { font-size: 12px; color: var(--text-muted); margin-top: auto; }
+.faq-list { display: flex; flex-direction: column; gap: 10px; max-width: 820px; }
+.faq-item { background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius-sm); overflow: hidden; }
+.faq-q { width: 100%; padding: 14px 16px; display: flex; justify-content: space-between; align-items: center; font-weight: 800; font-size: 14px; text-align: start; }
+.faq-a { padding: 0 16px 14px; color: var(--text-muted); font-size: 14px; display: none; }
+.faq-item.open .faq-a { display: block; }
+
+/* Size Guide Table */
+.tbl-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: center; }
+th, td { padding: 9px 10px; border-bottom: 1px solid var(--border); }
+th { background: var(--bg); font-weight: 800; color: var(--accent); }
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--border); background: #050505; color: #E5E5E5;
+  padding: 38px 0 22px; margin-top: 26px;
+}
+.footer-grid { display: grid; grid-template-columns: 1fr; gap: 24px; margin-bottom: 24px; }
+@media (min-width: 760px) { .footer-grid { grid-template-columns: 1.5fr 1fr 1fr; } }
+.social-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.social-btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 8px 14px; border-radius: 10px;
+  border: 1px solid #2A2A2A; background: #111; color: #fff; font-size: 13px; font-weight: 700;
+  transition: 0.2s;
+}
+.social-btn:hover { border-color: var(--accent); color: var(--accent); }
+.footer-links { display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: #A3A3A3; }
+.footer-links a:hover, .footer-links button:hover { color: #fff; text-align: start; }
+.footer-bottom {
+  border-top: 1px solid #1E1E1E; padding-top: 16px;
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+  font-size: 12px; color: #737373;
+}
+
+/* Floating WhatsApp */
+.wa-float {
+  position: fixed; bottom: 20px; inset-inline-end: 20px; z-index: 55;
+  width: 56px; height: 56px; border-radius: 50%;
+  background: #16A34A; color: #fff; display: grid; place-items: center;
+  box-shadow: 0 10px 28px rgba(22, 163, 74, 0.45);
+  transition: 0.2s; border: 2px solid #fff;
+}
+.wa-float:hover { transform: scale(1.08); }
+
+/* Modals & Drawers */
+.overlay {
+  position: fixed; inset: 0; background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(4px); z-index: 90;
+  opacity: 0; pointer-events: none; transition: 0.22s;
+}
+.overlay.open { opacity: 1; pointer-events: auto; }
+.drawer {
+  position: fixed; top: 0; bottom: 0; inset-inline-end: 0; z-index: 100;
+  width: min(440px, 100vw); background: var(--bg-elev); border-inline-start: 1px solid var(--border);
+  display: flex; flex-direction: column;
+  transform: translateX(100%); transition: 0.26s ease;
+}
+body[dir="rtl"] .drawer { transform: translateX(-100%); }
+.drawer.open { transform: translateX(0) !important; }
+.drawer-head {
+  padding: 16px 18px; border-bottom: 1px solid var(--border);
+  display: flex; justify-content: space-between; align-items: center;
+}
+.drawer-body { flex: 1; overflow-y: auto; padding: 16px 18px; display: flex; flex-direction: column; gap: 14px; }
+.drawer-foot { padding: 16px 18px; border-top: 1px solid var(--border); background: var(--bg); display: flex; flex-direction: column; gap: 10px; }
+
+.modal {
+  position: fixed; inset: 0; z-index: 110;
+  display: none; align-items: center; justify-content: center; padding: 14px;
+}
+.modal.open { display: flex; }
+.modal-box {
+  background: var(--bg-elev); border: 1px solid var(--border); border-radius: 18px;
+  width: min(920px, 100%); max-height: 92vh; overflow-y: auto;
+  box-shadow: var(--shadow); position: relative;
+}
+.modal-close {
+  position: sticky; top: 12px; float: inline-end; margin: 12px 12px 0 0; z-index: 5;
+  width: 34px; height: 34px; border-radius: 50%; background: var(--bg); border: 1px solid var(--border);
+  display: grid; place-items: center; font-weight: 900;
+}
+.qv-grid { display: grid; grid-template-columns: 1fr; gap: 20px; padding: 18px; }
+@media (min-width: 780px) { .qv-grid { grid-template-columns: 1.05fr 0.95fr; padding: 24px; } }
+.qv-main-img {
+  aspect-ratio: 1 / 1; border-radius: 14px; overflow: hidden; border: 1px solid var(--border);
+  background: #0A0A0A; display: grid; place-items: center; cursor: zoom-in;
+}
+.qv-main-img.bg-white { background: #fff; }
+.qv-main-img img { width: 100%; height: 100%; object-fit: contain; }
+.qv-main-img.bg-cover img { object-fit: cover; }
+.qv-thumbs { display: flex; gap: 8px; overflow-x: auto; margin-top: 10px; padding-bottom: 4px; }
+.qv-thumb {
+  width: 64px; height: 64px; border-radius: 8px; overflow: hidden;
+  border: 2px solid var(--border); flex-shrink: 0; cursor: pointer; background: #0A0A0A;
+}
+.qv-thumb.active { border-color: var(--accent); }
+.qv-thumb img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Cart item */
+.cart-item {
+  display: grid; grid-template-columns: 68px 1fr; gap: 12px;
+  background: var(--bg); border: 1px solid var(--border); border-radius: 12px; padding: 10px;
+}
+.cart-thumb { width: 68px; height: 68px; border-radius: 8px; overflow: hidden; background: #0A0A0A; display: grid; place-items: center; }
+.cart-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.qty-row { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+.qty-btn { width: 26px; height: 26px; border: 1px solid var(--border); border-radius: 6px; font-weight: 900; }
+
+/* Form fields */
+.field { display: flex; flex-direction: column; gap: 5px; }
+.field label { font-size: 12px; font-weight: 700; color: var(--text-muted); }
+.field input, .field select, .field textarea {
+  background: var(--bg); border: 1px solid var(--border); border-radius: 9px;
+  padding: 9px 11px; font-size: 13px; outline: none; width: 100%;
+}
+.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--accent); }
+.form-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+@media (max-width: 520px) { .form-2col { grid-template-columns: 1fr; } }
+
+.security-alert {
+  background: rgba(245, 158, 11, 0.12); border: 1px solid rgba(245, 158, 11, 0.45);
+  color: var(--text); border-radius: 10px; padding: 10px 12px; font-size: 12px; line-height: 1.5;
+}
+.security-alert strong { color: #F59E0B; }
+
+/* Lightbox */
+.lightbox {
+  position: fixed; inset: 0; z-index: 150; background: rgba(0,0,0,0.94);
+  display: none; align-items: center; justify-content: center; padding: 16px;
+}
+.lightbox.open { display: flex; }
+.lightbox img { max-width: 96vw; max-height: 90vh; object-fit: contain; border-radius: 8px; }
+.lightbox-close { position: fixed; top: 18px; inset-inline-end: 18px; width: 42px; height: 42px; border-radius: 50%; background: #fff; color: #000; font-size: 20px; font-weight: 900; }
+
+/* Toast */
+.toast {
+  position: fixed; bottom: 86px; left: 50%; transform: translateX(-50%) translateY(20px);
+  background: #111; color: #fff; border: 1px solid var(--accent);
+  padding: 10px 18px; border-radius: 999px; font-size: 13px; font-weight: 700;
+  opacity: 0; pointer-events: none; transition: 0.25s; z-index: 200; white-space: nowrap;
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+.empty-state { text-align: center; padding: 40px 18px; color: var(--text-muted); border: 1px dashed var(--border); border-radius: var(--radius); grid-column: 1 / -1; }
+.summary-line { display: flex; justify-content: space-between; font-size: 13px; }
+.summary-line.total { font-size: 17px; font-weight: 900; color: var(--accent); border-top: 1px solid var(--border); padding-top: 8px; margin-top: 4px; }
+</style>
+</head>
+<body dir="rtl">
+
+  <div class="announce" id="announce-bar"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-logo js-brand-logo"></span>
+        <span class="brand-text">
+          <span class="brand-name js-brand-name">MAROZZ SNKRZ</span>
+          <span class="brand-sub">STREETWEAR</span>
+        </span>
+      </a>
+      <nav class="nav-links">
+        <a href="#catalog" data-i18n="shop"></a>
+        <a href="#catalog" onclick="document.querySelector('.cat-chip[data-cat=offers]').click()" data-i18n="offers"></a>
+        <a href="javascript:void(0)" onclick="window.openModal('size-modal')" data-i18n="sizeGuide"></a>
+        <a href="#reviews" data-i18n="reviews"></a>
+        <a href="javascript:void(0)" onclick="window.openModal('orders-modal')" data-i18n="orders"></a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="btn-lang" aria-label="Language">EN</button>
+        <button class="icon-btn" id="btn-theme" aria-label="Theme">☀️</button>
+        <button class="icon-btn" onclick="window.openModal('wish-modal')" aria-label="Wishlist">♡<span class="badge-count" id="wish-count">0</span></button>
+        <button class="icon-btn" onclick="window.openDrawer('cart-drawer')" aria-label="Cart">🛒<span class="badge-count" id="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <span class="hero-kicker" data-i18n="heroKicker"></span>
+          <h1 class="hero-title" data-i18n="heroTitle"></h1>
+          <p class="hero-desc" id="hero-desc"></p>
+          <div class="hero-ctas">
+            <a href="#catalog" class="btn btn-primary" data-i18n="heroShop"></a>
+            <button type="button" class="btn btn-wa" onclick="document.getElementById('wa-float-btn').click()">💬 <span data-i18n="heroWa"></span></button>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><strong id="stat-models">9+</strong><span data-i18n="stModels"></span></div>
+            <div class="stat"><strong>27</strong><span data-i18n="stGovs"></span></div>
+            <div class="stat"><strong>100%</strong><span data-i18n="stQuality"></span></div>
+          </div>
+        </div>
+        <div class="hero-visual" id="hero-visual-box"></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item"><span class="ti-ico">👀</span><div><strong data-i18n="t1t"></strong><small data-i18n="t1s"></small></div></div>
+        <div class="trust-item"><span class="ti-ico">🚚</span><div><strong data-i18n="t2t"></strong><small data-i18n="t2s"></small></div></div>
+        <div class="trust-item"><span class="ti-ico">🔁</span><div><strong data-i18n="t3t"></strong><small data-i18n="t3s"></small></div></div>
+        <div class="trust-item"><span class="ti-ico">🛡️</span><div><strong data-i18n="t4t"></strong><small data-i18n="t4s"></small></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="secCatalog"></h2>
+          <button class="btn btn-outline btn-sm" onclick="window.openModal('size-modal')">📏 <span data-i18n="sizeGuide"></span></button>
+        </div>
+
+        <div class="filters-bar">
+          <div class="filter-row">
+            <button class="chip cat-chip active" data-cat="all" data-i18n="all"></button>
+            <button class="chip cat-chip" data-cat="new" data-i18n="catNew"></button>
+            <button class="chip cat-chip" data-cat="stock" data-i18n="catStock"></button>
+            <button class="chip cat-chip" data-cat="offers" data-i18n="catOffers"></button>
+          </div>
+          <div class="filter-row">
+            <input class="search-input" id="search-box" type="search" data-i18n-ph="searchPh">
+            <select class="select-input" id="filter-brand"></select>
+            <select class="select-input" id="filter-size"></select>
+            <select class="select-input" id="filter-sort">
+              <option value="featured" data-i18n="sortFeat"></option>
+              <option value="low" data-i18n="sortLow"></option>
+              <option value="high" data-i18n="sortHigh"></option>
+              <option value="disc" data-i18n="sortDisc"></option>
+            </select>
+          </div>
+        </div>
+
+        <div class="products-grid" id="products-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews" style="border-top:1px solid var(--border);background:var(--bg-elev);">
+      <div class="container">
+        <div class="section-head"><h2 class="section-title" data-i18n="secReviews"></h2></div>
+        <div class="reviews-grid" id="reviews-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head"><h2 class="section-title" data-i18n="secFaq"></h2></div>
+        <div class="faq-list">
+          <div class="faq-item open"><button class="faq-q" type="button"><span data-i18n="faq1q"></span><span>+</span></button><div class="faq-a" data-i18n="faq1a"></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span data-i18n="faq2q"></span><span>+</span></button><div class="faq-a" data-i18n="faq2a"></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span data-i18n="faq3q"></span><span>+</span></button><div class="faq-a" data-i18n="faq3a"></div></div>
+          <div class="faq-item"><button class="faq-q" type="button"><span data-i18n="faq4q"></span><span>+</span></button><div class="faq-a" data-i18n="faq4a"></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom:10px;">
+            <span class="brand-logo js-brand-logo"></span>
+            <span class="brand-name js-brand-name" style="color:#fff;">MAROZZ SNKRZ</span>
+          </div>
+          <p style="font-size:13px;color:#A3A3A3;max-width:340px;" data-i18n="securityFooter"></p>
+          <div class="social-row" id="footer-socials"></div>
+        </div>
+        <div>
+          <h4 style="margin-bottom:10px;font-size:14px;" data-i18n="quickLinks"></h4>
+          <div class="footer-links">
+            <a href="#catalog" data-i18n="shop"></a>
+            <a href="#reviews" data-i18n="reviews"></a>
+            <a href="#faq" data-i18n="secFaq"></a>
+            <button onclick="window.openModal('size-modal')" data-i18n="sizeGuide"></button>
+            <button onclick="window.openModal('orders-modal')" data-i18n="orders"></button>
+          </div>
+        </div>
+        <div>
+          <h4 style="margin-bottom:10px;font-size:14px;" data-i18n="paymentNoteTitle"></h4>
+          <div style="font-size:12px;color:#A3A3A3;line-height:1.7;">
+            • COD (دفع عند الاستلام)<br>
+            • InstaPay (تأكيد بعد المراجعة)<br>
+            • Vodafone Cash (تأكيد بعد المراجعة)
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 <strong class="js-brand-name">MAROZZ SNKRZ</strong></span>
+        <span>Built for fast mobile checkout ⚡</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a id="wa-float-btn" class="wa-float" href="#" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+    <svg viewBox="0 0 32 32" width="30" height="30" fill="#fff"><path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.346.614 4.64 1.78 6.662L2.667 29.333l6.854-1.797A13.28 13.28 0 0 0 16.004 29.333C23.36 29.333 29.333 23.36 29.333 16S23.36 2.667 16.004 2.667zm0 24.222a10.85 10.85 0 0 1-5.53-1.51l-.396-.235-4.067 1.066 1.086-3.964-.258-.408A10.85 10.85 0 0 1 5.111 16c0-6.006 4.887-10.889 10.893-10.889S26.889 9.994 26.889 16 22.006 26.889 16.004 26.889zm5.972-8.155c-.327-.164-1.936-.956-2.236-1.065-.3-.109-.518-.164-.736.164-.218.327-.846 1.065-1.037 1.283-.191.218-.382.246-.709.082-.327-.164-1.382-.51-2.633-1.624-.973-.868-1.63-1.94-1.821-2.268-.191-.327-.02-.504.144-.668.147-.147.327-.382.491-.573.164-.191.218-.327.327-.546.109-.218.055-.409-.027-.573-.082-.164-.736-1.773-1.009-2.428-.266-.638-.536-.552-.736-.562l-.627-.011c-.218 0-.573.082-.873.409s-1.146 1.119-1.146 2.728 1.173 3.165 1.337 3.383c.164.218 2.309 3.526 5.593 4.944.781.337 1.391.539 1.867.69.784.249 1.498.214 2.062.13.629-.094 1.936-.791 2.209-1.555.273-.764.273-1.419.191-1.555-.082-.136-.3-.218-.627-.382z"/></svg>
+  </a>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Cart Drawer -->
+  <aside class="drawer" id="cart-drawer">
+    <div class="drawer-head">
+      <strong style="font-size:17px;" data-i18n="cartTitle"></strong>
+      <button class="icon-btn" style="width:32px;height:32px;" onclick="window.closeAllOverlays()">✕</button>
+    </div>
+    <div class="drawer-body">
+      <div id="cart-items" style="display:flex;flex-direction:column;gap:10px;"></div>
+      <div style="display:flex;gap:8px;">
+        <input id="coupon-input" class="search-input" style="min-width:0;" data-i18n-ph="couponPh">
+        <button id="apply-coupon" class="btn btn-outline btn-sm" data-i18n="apply"></button>
+      </div>
+      <div id="cart-summary" style="display:flex;flex-direction:column;gap:5px;border-top:1px solid var(--border);padding-top:10px;"></div>
+      <div style="display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--border);padding-top:12px;">
+        <div class="field"><label data-i18n="nameLbl"></label><input id="co-name" required></div>
+        <div class="field"><label data-i18n="phoneLbl"></label><input id="co-phone" type="tel" placeholder="01XXXXXXXXX" required></div>
+        <div class="field"><label data-i18n="govLbl"></label><select id="co-gov"></select></div>
+        <div class="field"><label data-i18n="addrLbl"></label><input id="co-addr" required></div>
+        <div class="field"><label data-i18n="payLbl"></label>
+          <select id="co-pay">
+            <option value="cod" data-i18n="payCod"></option>
+            <option value="instapay" data-i18n="payInstapay"></option>
+            <option value="vodafone_cash" data-i18n="payCash"></option>
+          </select>
+        </div>
+        <div id="pay-security-note" class="security-alert" style="display:none;"></div>
+        <div class="field"><label data-i18n="notesLbl"></label><textarea id="co-notes" rows="2"></textarea></div>
+      </div>
+    </div>
+    <div class="drawer-foot">
+      <button id="btn-wa-checkout" class="btn btn-wa" style="width:100%;">💬 <span data-i18n="checkoutBtn"></span></button>
+      <button id="btn-copy-order" class="btn btn-outline btn-sm" style="width:100%;" data-i18n="copyBtn"></button>
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="modal" id="qv-modal"><div class="modal-box"><button class="modal-close" onclick="window.closeAllOverlays()">✕</button><div id="qv-content"></div></div></div>
+
+  <!-- Wishlist Modal -->
+  <div class="modal" id="wish-modal"><div class="modal-box" style="max-width:560px;padding:18px;"><button class="modal-close" onclick="window.closeAllOverlays()" style="margin:0;">✕</button><h3 style="margin-bottom:14px;" data-i18n="wishlistTitle"></h3><div id="wish-list-box" style="display:flex;flex-direction:column;gap:10px;"></div></div></div>
+
+  <!-- Orders Modal -->
+  <div class="modal" id="orders-modal"><div class="modal-box" style="max-width:560px;padding:18px;"><button class="modal-close" onclick="window.closeAllOverlays()" style="margin:0;">✕</button><h3 style="margin-bottom:14px;" data-i18n="ordersTitle"></h3><div id="orders-list-box" style="display:flex;flex-direction:column;gap:10px;"></div></div></div>
+
+  <!-- Size Guide Modal -->
+  <div class="modal" id="size-modal">
+    <div class="modal-box" style="max-width:560px;padding:20px;">
+      <button class="modal-close" onclick="window.closeAllOverlays()" style="margin:0;">✕</button>
+      <h3 style="margin-bottom:12px;" data-i18n="sizeTitle"></h3>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr><th>EU</th><th>US (Men)</th><th>UK</th><th>Foot Length (CM)</th></tr></thead>
+          <tbody>
+            <tr><td>37</td><td>5</td><td>4</td><td>23.5 cm</td></tr>
+            <tr><td>38</td><td>5.5</td><td>5</td><td>24.0 cm</td></tr>
+            <tr><td>39</td><td>6.5</td><td>5.5</td><td>24.5 cm</td></tr>
+            <tr><td>40</td><td>7</td><td>6</td><td>25.0 cm</td></tr>
+            <tr><td>41</td><td>8</td><td>7</td><td>26.0 cm</td></tr>
+            <tr><td>42</td><td>8.5</td><td>7.5</td><td>26.5 cm</td></tr>
+            <tr><td>43</td><td>9.5</td><td>8.5</td><td>27.5 cm</td></tr>
+            <tr><td>44</td><td>10</td><td>9</td><td>28.0 cm</td></tr>
+            <tr><td>45</td><td>11</td><td>10</td><td>29.0 cm</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox"><button class="lightbox-close">✕</button><img id="lightbox-img" src="" alt=""></div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Embedded Store Data -->
+  <script id="store-data" type="application/json">{"config": {"brandName": "MAROZZ SNKRZ", "brandTaglineAr": "كوتشيهات ستريت وير بجودة ميرور أوريجينال — شحن لكل محافظات مصر", "brandTaglineEn": "High-contrast streetwear sneakers — Shipping across all 27 Egyptian governorates", "announcementAr": "شحن سريع لكل محافظات مصر ⚡ استخدم كود MAROZZ10 لخصم 10% | تأكيد التحويل عبر واتساب فقط", "announcementEn": "Fast shipping across Egypt ⚡ Use code MAROZZ10 for 10% OFF | Transfer confirmation via WhatsApp only", "whatsappNumber": "", "instagramUrl": "", "facebookUrl": "", "tiktokUrl": "", "liveSiteUrl": "", "ogImageUrl": "", "logoDataUrl": "", "heroImageUrl": "", "couponCode": "MAROZZ10", "couponPercent": 10, "freeShippingThreshold": 3500, "shippingZones": {"cairoGiza": 65, "alexCanal": 80, "delta": 85, "upperRedSea": 100}, "instapayNoteAr": "يتم إرسال عنوان إنستاباي داخل شات الواتساب بعد تأكيد توفر المقاس — لا يتم تأكيد الدفع بسكرين شوت فقط، بل بعد مراجعة وصول المبلغ فعلياً.", "instapayNoteEn": "InstaPay details are sent in WhatsApp after confirming size availability. Transfers are confirmed after balance verification, never by screenshot alone.", "vodafoneCashNoteAr": "يتم إرسال رقم فودافون كاش داخل شات الواتساب بعد تأكيد توفر المقاس — يتم تأكيد الأوردر بعد التأكد الفعلي من استلام الرصيد.", "vodafoneCashNoteEn": "Vodafone Cash number is sent in WhatsApp after confirming size availability. Orders are confirmed after actual receipt check."}, "products": [{"id": "j4-black-cat", "name": "Jordan 4 Black Cat", "brand": "Jordan", "price": 1850, "oldPrice": 2100, "badge": "Available in Stock", "category": "stock", "sizes": [40, 41, 42, 43, 44, 45], "inStock": true, "bgMode": "dark", "svgPreset": "j4_black", "images": [], "descAr": "التصميم الأيقوني الأسود بالكامل بتفاصيل مطفية ونعل عالي الثبات لإطلالة ستريت وير جريئة.", "descEn": "All-black iconic silhouette with matte finish overlays and crisp streetwear presence."}, {"id": "j4-white-oreo", "name": "Jordan 4 White Oreo", "brand": "Jordan", "price": 1850, "oldPrice": 0, "badge": "New Arrival", "category": "new", "sizes": [40, 41, 42, 43, 44], "inStock": true, "bgMode": "dark", "svgPreset": "j4_white_oreo", "images": [], "descAr": "أبيض ناصع مع نقاط أوريو رمادية وتفاصيل جلد ناعمة تليق على كل أوتفيت يومي.", "descEn": "Crisp white leather paired with speckled cement grey accents for clean everyday fits."}, {"id": "j4-fire-red", "name": "Jordan 4 Fire Red", "brand": "Jordan", "price": 1900, "oldPrice": 2150, "badge": "Available in Stock", "category": "offers", "sizes": [41, 42, 43, 44, 45], "inStock": true, "bgMode": "dark", "svgPreset": "j4_fire_red", "images": [], "descAr": "مكس الأبيض والأسود والأحمر الناري — مطابق تماماً لهوية MAROZZ الحادة.", "descEn": "Classic white, jet black, and fire red blocking that hits hard on every angle."}, {"id": "j4-white-cement", "name": "Jordan 4 White Cement", "brand": "Jordan", "price": 1850, "oldPrice": 0, "badge": "Available in Stock", "category": "stock", "sizes": [40, 41, 42, 43, 44], "inStock": true, "bgMode": "dark", "svgPreset": "j4_cement", "images": [], "descAr": "كلاسيك جوردن 4 الأصلي بنقشة السيمنت المميزة وتفاصيل سوداء وحمراء متوازنة.", "descEn": "Timeless White Cement speckled midsole with bold black wing accents."}, {"id": "adidas-adistar", "name": "Adidas Adistar", "brand": "Adidas", "price": 1500, "oldPrice": 1700, "badge": "New Arrival", "category": "offers", "sizes": [38, 39, 40, 41, 42, 43, 44], "inStock": true, "bgMode": "dark", "svgPreset": "adistar", "images": [], "descAr": "راحة يومية فائقة مع نعل سميك مبطن وتصميم رياضي أنيق مناسب للمشي الطويل.", "descEn": "High-cushion daily runner built with a chunky sculptural sole for all-day comfort."}, {"id": "asics-gel", "name": "Asics Gel", "brand": "Asics", "price": 1500, "oldPrice": 1700, "badge": "Available in Stock", "category": "offers", "sizes": [38, 39, 40, 41, 42, 43, 44], "inStock": true, "bgMode": "white", "svgPreset": "asics_gel", "images": [], "descAr": "موديل شبك خفيف بتهوية ممتازة وتقنية جل مريحة للوقفة والحركة اليومية.", "descEn": "Breathable retro mesh runner featuring responsive cushioned heel geometry."}, {"id": "air-force-1", "name": "Air Force 1", "brand": "Nike", "price": 1200, "oldPrice": 1400, "badge": "Available in Stock", "category": "offers", "sizes": [37, 38, 39, 40, 41, 42, 43, 44, 45], "inStock": true, "bgMode": "dark", "svgPreset": "af1", "images": [], "descAr": "الكوتشي الأبيض الأساسي اللي لازم يكون في دولاب كل حد — خامة نظيفة وتقفيل ممتاز.", "descEn": "The essential low-top white icon with clean stitching and durable cup sole."}, {"id": "nb-530", "name": "New Balance 530", "brand": "New Balance", "price": 1450, "oldPrice": 1650, "badge": "New Arrival", "category": "new", "sizes": [37, 38, 39, 40, 41, 42, 43, 44], "inStock": true, "bgMode": "white", "svgPreset": "nb530", "images": [], "descAr": "استايل Y2K شبك سيلفر وأبيض مريح وخفيف جداً على الرجل.", "descEn": "Lightweight Y2K metallic-silver mesh runner with clean everyday versatility."}, {"id": "zara-platform", "name": "Zara Platform", "brand": "Zara", "price": 1350, "oldPrice": 0, "badge": "New Arrival", "category": "new", "sizes": [36, 37, 38, 39, 40, 41], "inStock": true, "bgMode": "white", "svgPreset": "platform", "images": [], "descAr": "سنيكرز بلاتفورم مينيمال بارتفاع مريح وتفاصيل نظيفة تناسب اللبس الكاجوال والشيك.", "descEn": "Minimal elevated platform sneaker pairing clean lines with cushioned lift."}], "reviews": [{"id": "r1", "name": "أحمد طارق", "city": "القاهرة", "rating": 5, "model": "Jordan 4 Black Cat", "text": "التقفيل والخامة محترمين جداً والمقاس طلع مظبوط بالمللي، والتوصيل خد يومين بس."}, {"id": "r2", "name": "يوسف عادل", "city": "الإسكندرية", "rating": 5, "model": "Air Force 1", "text": "تاني مرة أطلب منهم، الباكدجيج شيك والرد سريع على الواتساب وفعلاً مريح جداً في اللبس."}, {"id": "r3", "name": "منة خالد", "city": "الجيزة", "rating": 5, "model": "New Balance 530", "text": "خفيف أوي وشيك في الحقيقة أكتر من الصور، والتعامل راقي جداً في المعاينة قبل الاستلام."}]}</script>
+  <script id="core-js">
+(function() {
+  const rawEl = document.getElementById('store-data');
+  window.STORE_DATA = JSON.parse(rawEl ? rawEl.textContent : '{}');
+
+  const STORAGE_KEY_CART = 'marozz_cart_v1';
+  const STORAGE_KEY_WISH = 'marozz_wish_v1';
+  const STORAGE_KEY_ORDERS = 'marozz_orders_v1';
+  const STORAGE_KEY_PREF = 'marozz_pref_v1';
+
+  const GOVS = [
+    { nameAr: 'القاهرة', nameEn: 'Cairo', zone: 'cairoGiza' },
+    { nameAr: 'الجيزة', nameEn: 'Giza', zone: 'cairoGiza' },
+    { nameAr: 'القليوبية (شبرا/العبور)', nameEn: 'Qalyubia', zone: 'cairoGiza' },
+    { nameAr: 'الإسكندرية', nameEn: 'Alexandria', zone: 'alexCanal' },
+    { nameAr: 'بورسعيد', nameEn: 'Port Said', zone: 'alexCanal' },
+    { nameAr: 'الإسماعيلية', nameEn: 'Ismailia', zone: 'alexCanal' },
+    { nameAr: 'السويس', nameEn: 'Suez', zone: 'alexCanal' },
+    { nameAr: 'الدقهلية (المنصورة)', nameEn: 'Dakahlia', zone: 'delta' },
+    { nameAr: 'الشرقية (الزقازيق)', nameEn: 'Sharqia', zone: 'delta' },
+    { nameAr: 'الغربية (طنطا)', nameEn: 'Gharbia', zone: 'delta' },
+    { nameAr: 'المنوفية', nameEn: 'Monufia', zone: 'delta' },
+    { nameAr: 'البحيرة', nameEn: 'Beheira', zone: 'delta' },
+    { nameAr: 'كفر الشيخ', nameEn: 'Kafr El Sheikh', zone: 'delta' },
+    { nameAr: 'دمياط', nameEn: 'Damietta', zone: 'delta' },
+    { nameAr: 'الفيوم', nameEn: 'Fayoum', zone: 'delta' },
+    { nameAr: 'بني سويف', nameEn: 'Beni Suef', zone: 'upperRedSea' },
+    { nameAr: 'المنيا', nameEn: 'Minya', zone: 'upperRedSea' },
+    { nameAr: 'أسيوط', nameEn: 'Asyut', zone: 'upperRedSea' },
+    { nameAr: 'سوهاج', nameEn: 'Sohag', zone: 'upperRedSea' },
+    { nameAr: 'قنا', nameEn: 'Qena', zone: 'upperRedSea' },
+    { nameAr: 'الأقصر', nameEn: 'Luxor', zone: 'upperRedSea' },
+    { nameAr: 'أسوان', nameEn: 'Aswan', zone: 'upperRedSea' },
+    { nameAr: 'البحر الأحمر (الغردقة)', nameEn: 'Red Sea', zone: 'upperRedSea' },
+    { nameAr: 'مطروح', nameEn: 'Matrouh', zone: 'upperRedSea' },
+    { nameAr: 'شمال سيناء', nameEn: 'North Sinai', zone: 'upperRedSea' },
+    { nameAr: 'جنوب سيناء (شرم)', nameEn: 'South Sinai', zone: 'upperRedSea' },
+    { nameAr: 'الوادي الجديد', nameEn: 'New Valley', zone: 'upperRedSea' }
+  ];
+
+  // Crisp pure SVG studio sneaker silhouettes so store looks sharp immediately
+  window.getBrandLogoSVG = function() {
+    return `<svg viewBox="0 0 64 64" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <rect width="64" height="64" fill="#070707"/>
+      <path d="M10 50 L10 14 L22 14 L32 34 L42 14 L54 14 L54 50 L44 50 L44 29 L34 48 L30 48 L20 29 L20 50 Z" fill="#FFFFFF"/>
+      <polygon points="36,4 23,31 32,31 27,60 44,26 34,26" fill="#E10600" stroke="#070707" stroke-width="1.5"/>
+    </svg>`;
+  };
+
+  window.getSneakerSVG = function(preset, bgMode) {
+    const isWhiteBg = bgMode === 'white';
+    const palettes = {
+      j4_black:      { upper: '#1D1D1F', mid: '#0F0F10', sole: '#2C2C2E', wing: '#111111', lace: '#2A2A2D', accent: '#E10600', net: '#3A3A3D' },
+      j4_white_oreo: { upper: '#F4F4F5', mid: '#D4D4D8', sole: '#9CA3AF', wing: '#9CA3AF', lace: '#E5E7EB', accent: '#E10600', net: '#A1A1AA' },
+      j4_fire_red:   { upper: '#F8FAFC', mid: '#171717', sole: '#E10600', wing: '#171717', lace: '#FFFFFF', accent: '#E10600', net: '#CBD5E1' },
+      j4_cement:     { upper: '#F5F5F4', mid: '#A8A29E', sole: '#1C1917', wing: '#1C1917', lace: '#F5F5F4', accent: '#E10600', net: '#D6D3D1' },
+      adistar:       { upper: '#E5E7EB', mid: '#1F2937', sole: '#E10600', wing: '#111827', lace: '#FFFFFF', accent: '#E10600', net: '#9CA3AF' },
+      asics_gel:     { upper: '#E2E8F0', mid: '#FFFFFF', sole: '#475569', wing: '#0F172A', lace: '#F1F5F9', accent: '#E10600', net: '#94A3B8' },
+      af1:           { upper: '#FFFFFF', mid: '#F4F4F5', sole: '#E5E7EB', wing: '#E5E7EB', lace: '#FFFFFF', accent: '#D4D4D8', net: '#E5E7EB' },
+      nb530:         { upper: '#F8FAFC', mid: '#CBD5E1', sole: '#64748B', wing: '#1E293B', lace: '#FFFFFF', accent: '#94A3B8', net: '#94A3B8' },
+      platform:      { upper: '#F5F5F5', mid: '#FFFFFF', sole: '#D4D4D8', wing: '#E5E5E5', lace: '#FFFFFF', accent: '#171717', net: '#E5E5E5' }
+    };
+    const p = palettes[preset] || palettes.j4_black;
+    const strokeCol = isWhiteBg ? '#18181B' : '#3F3F46';
+    const glow = isWhiteBg ? 'rgba(0,0,0,0.08)' : 'rgba(225,6,0,0.28)';
+    return `<svg viewBox="0 0 360 280" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="g_${preset}_${bgMode}" cx="50%" cy="62%" r="45%">
+          <stop offset="0%" stop-color="${glow}"/>
+          <stop offset="100%" stop-color="transparent"/>
+        </radialGradient>
+      </defs>
+      <rect width="360" height="280" fill="${isWhiteBg ? '#FFFFFF' : '#0A0A0A'}"/>
+      <ellipse cx="180" cy="212" rx="135" ry="26" fill="url(#g_${preset}_${bgMode})"/>
+      <ellipse cx="180" cy="215" rx="122" ry="12" fill="${isWhiteBg ? 'rgba(0,0,0,0.12)' : 'rgba(0,0,0,0.72)'}"/>
+      <g transform="translate(22,28)">
+        <!-- Sole & Midsole -->
+        <path d="M22 178 C65 184, 240 186, 294 176 C300 172, 298 160, 292 157 L22 154 C14 159, 14 174, 22 178 Z" fill="${p.sole}" stroke="${strokeCol}" stroke-width="1.5"/>
+        <path d="M18 156 L296 156 C295 143, 286 135, 272 135 L100 132 L24 128 C16 135, 14 148, 18 156 Z" fill="${p.mid}" stroke="${strokeCol}" stroke-width="1.2"/>
+        <!-- Air unit window -->
+        <rect x="44" y="158" width="44" height="10" rx="5" fill="${p.accent}" opacity="0.88"/>
+        <!-- Main Upper -->
+        <path d="M26 128 C20 96, 28 52, 54 44 C78 36, 98 62, 126 70 C166 80, 210 92, 256 106 C280 113, 294 124, 292 140 L20 140 Z" fill="${p.upper}" stroke="${strokeCol}" stroke-width="1.8" stroke-linejoin="round"/>
+        <!-- Collar & Lining -->
+        <path d="M52 44 C76 34, 96 58, 122 68 L112 78 C86 68, 70 54, 48 58 Z" fill="${p.wing}"/>
+        <!-- Mesh/Net Panel -->
+        <path d="M126 102 L182 108 L172 132 L114 128 Z" fill="${p.net}" opacity="0.65" stroke="${strokeCol}" stroke-width="1"/>
+        <!-- Support Wing / Branding Overlay -->
+        <path d="M74 74 L132 94 L118 124 L62 114 Z" fill="${p.wing}" stroke="${strokeCol}" stroke-width="1"/>
+        <!-- Toe Box Line -->
+        <path d="M204 114 C236 116, 266 124, 286 138" fill="none" stroke="${strokeCol}" stroke-width="1.4" opacity="0.65"/>
+        <!-- Laces -->
+        <line x1="128" y1="73" x2="150" y2="82" stroke="${p.lace}" stroke-width="4" stroke-linecap="round"/>
+        <line x1="146" y1="79" x2="168" y2="88" stroke="${p.lace}" stroke-width="4" stroke-linecap="round"/>
+        <line x1="164" y1="86" x2="186" y2="95" stroke="${p.lace}" stroke-width="4" stroke-linecap="round"/>
+        <!-- Heel Tab -->
+        <path d="M36 46 L52 34 L62 46 L48 58 Z" fill="${p.accent}"/>
+      </g>
+    </svg>`;
+  };
+
+  window.normalizeEgyptPhone = function(num) {
+    let d = String(num || '').replace(/\D+/g, '');
+    if (!d) return '';
+    if (d.startsWith('00')) d = d.slice(2);
+    if (d.startsWith('01') && d.length === 11) d = '2' + d;
+    if (d.startsWith('1') && d.length === 10) d = '20' + d;
+    return d;
+  };
+
+  window.escapeHtml = function(s) {
+    return String(s ?? '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+  };
+
+  const prefs = JSON.parse(localStorage.getItem(STORAGE_KEY_PREF) || '{"theme":"dark","lang":"ar"}');
+  let state = {
+    theme: prefs.theme || 'dark',
+    lang: prefs.lang || 'ar',
+    category: 'all',
+    brand: 'all',
+    size: 'all',
+    sort: 'featured',
+    query: '',
+    selectedSizes: {},
+    cart: JSON.parse(localStorage.getItem(STORAGE_KEY_CART) || '[]'),
+    wish: JSON.parse(localStorage.getItem(STORAGE_KEY_WISH) || '[]'),
+    orders: JSON.parse(localStorage.getItem(STORAGE_KEY_ORDERS) || '[]'),
+    appliedCoupon: '',
+    qvProductId: null,
+    qvImgIdx: 0
+  };
+
+  const I18N = {
+    ar: {
+      shop: 'المتجر', offers: 'العروض', sizeGuide: 'دليل المقاسات', reviews: 'التقييمات', orders: 'طلباتي',
+      heroKicker: '⚡ تشكيلة ستريت وير 2026',
+      heroTitle: 'خطوتك الجاية<br>بـ <span>طاقة MAROZZ</span>',
+      heroShop: 'تسوّق الآن', heroWa: 'تواصل واتساب',
+      stModels: 'موديل متاح', stGovs: 'محافظة شحن', stQuality: 'فحص قبل الاستلام',
+      t1t: 'معاينة قبل الاستلام', t1s: 'اطمن على الخامة والمقاس',
+      t2t: 'شحن لكل مصر', t2s: 'توصيل لباب البيت (27 محافظة)',
+      t3t: 'تبديل مقاس مرن', t3s: 'متاح خلال 48 ساعة',
+      t4t: 'دفع آمن ومضمون', t4s: 'عند الاستلام / إنستاباي / كاش',
+      secCatalog: 'الكوليكشن المتاح', secReviews: 'آراء العملاء', secFaq: 'الأسئلة الشائعة',
+      all: 'الكل', catNew: 'New Arrival', catStock: 'Available in Stock', catOffers: 'عروض',
+      searchPh: 'ابحث باسم الموديل أو البراند...',
+      allBrands: 'كل البراندات', allSizes: 'كل المقاسات',
+      sortFeat: 'الترتيب: الأبرز', sortLow: 'السعر: الأقل للأعلى', sortHigh: 'السعر: الأعلى للأقل', sortDisc: 'الأكثر خصماً',
+      addCart: 'أضف للسلة', soldOut: 'خلصان مؤقتاً', egp: 'ج.م',
+      pickSizeFirst: 'اختار المقاس الأول', addedToast: 'تمت الإضافة للسلة ✓',
+      cartTitle: 'سلة المشتريات', emptyCart: 'السلة فاضية — اختار موديلك الأول!',
+      couponPh: 'كود الخصم (مثال: MAROZZ10)', apply: 'تطبيق',
+      subtotal: 'إجمالي المنتجات', discount: 'الخصم', shipping: 'الشحن', grandTotal: 'الإجمالي النهائي',
+      freeShip: 'مجاني 🎉', checkoutBtn: 'إرسال الأوردر عبر واتساب', copyBtn: 'نسخ نص الأوردر',
+      nameLbl: 'الاسم الكامل *', phoneLbl: 'رقم الموبايل *', govLbl: 'المحافظة *', addrLbl: 'العنوان بالتفصيل *',
+      payLbl: 'طريقة الدفع', payCod: 'دفع عند الاستلام (COD)', payInstapay: 'إنستاباي (InstaPay)', payCash: 'فودافون كاش',
+      notesLbl: 'ملاحظات (اختياري)', orderNowWa: 'اطلب الموديل فوراً على واتساب',
+      fillReq: 'اكتب الاسم والموبايل والمحافظة والعنوان الأول',
+      noWaCfg: 'تم نسخ نص الأوردر! ضيف رقم الواتساب من الإعدادات أو ابعتهولنا مباشرة.',
+      copied: 'تم النسخ ✓',
+      faq1q: 'هل متاح المعاينة قبل الاستلام؟', faq1a: 'أيوه طبعاً، متاح تعاين الكوتشي وتتأكد من الخامة والمقاس قبل ما تستلم وتدفع.',
+      faq2q: 'الشحن بياخد كام يوم؟', faq2a: 'القاهرة والجيزة خلال 24-48 ساعة عمل، وباقي المحافظات خلال 2-4 أيام عمل.',
+      faq3q: 'لو المقاس طلع ضيق أو واسع؟', faq3a: 'متاح استبدال المقاس خلال 48 ساعة بشرط يكون بحالته الأصلية وبدون استخدام.',
+      faq4q: 'إزاي تأكيد الدفع لو اخترت إنستاباي أو فودافون كاش؟', faq4a: 'بنبعتلك بيانات التحويل جوه شات الواتساب بعد تأكيد توفر المقاس، والتأكيد بيتم بعد وصول المبلغ فعلياً مش بسكرين شوت فقط.',
+      wishlistTitle: 'المفضلة', ordersTitle: 'طلباتي السابقة', sizeTitle: 'دليل المقاسات (EU / CM)',
+      followUs: 'تابعنا وتواصل معنا', quickLinks: 'روابط سريعة', paymentNoteTitle: 'تنبيه أمان الدفع',
+      securityFooter: 'لا تعتمد على إرسال سكرين شوت للتحويل — يتم تأكيد الأوردر بعد مراجعة وصول المبلغ رسمياً على واتساب.'
+    },
+    en: {
+      shop: 'Shop', offers: 'Offers', sizeGuide: 'Size Guide', reviews: 'Reviews', orders: 'My Orders',
+      heroKicker: '⚡ STREETWEAR DROP 2026',
+      heroTitle: 'NEXT STEP<br>WITH <span>MAROZZ ENERGY</span>',
+      heroShop: 'Shop Now', heroWa: 'WhatsApp Us',
+      stModels: 'Models Ready', stGovs: 'Governorates', stQuality: 'Inspect First',
+      t1t: 'Inspect Before Pay', t1s: 'Check quality & fit on delivery',
+      t2t: 'Egypt-Wide Delivery', t2s: 'Doorstep across 27 governorates',
+      t3t: 'Size Exchange', t3s: 'Within 48 hours unworn',
+      t4t: 'Verified Payments', t4s: 'COD / InstaPay / Vodafone Cash',
+      secCatalog: 'Sneaker Drop', secReviews: 'Customer Reviews', secFaq: 'FAQ',
+      all: 'All', catNew: 'New Arrival', catStock: 'Available in Stock', catOffers: 'Offers',
+      searchPh: 'Search model or brand...',
+      allBrands: 'All Brands', allSizes: 'All Sizes',
+      sortFeat: 'Sort: Featured', sortLow: 'Price: Low to High', sortHigh: 'Price: High to Low', sortDisc: 'Biggest Discount',
+      addCart: 'Add to Cart', soldOut: 'Sold Out', egp: 'EGP',
+      pickSizeFirst: 'Select a size first', addedToast: 'Added to cart ✓',
+      cartTitle: 'Shopping Cart', emptyCart: 'Your cart is empty — pick your pair!',
+      couponPh: 'Promo code (e.g. MAROZZ10)', apply: 'Apply',
+      subtotal: 'Subtotal', discount: 'Discount', shipping: 'Shipping', grandTotal: 'Total',
+      freeShip: 'FREE 🎉', checkoutBtn: 'Order via WhatsApp', copyBtn: 'Copy Order Text',
+      nameLbl: 'Full Name *', phoneLbl: 'Phone Number *', govLbl: 'Governorate *', addrLbl: 'Full Address *',
+      payLbl: 'Payment Method', payCod: 'Cash on Delivery', payInstapay: 'InstaPay', payCash: 'Vodafone Cash',
+      notesLbl: 'Notes (Optional)', orderNowWa: 'Instant WhatsApp Order',
+      fillReq: 'Please fill Name, Phone, Governorate, and Address',
+      noWaCfg: 'Order text copied! Set WhatsApp number in Settings.',
+      copied: 'Copied ✓',
+      faq1q: 'Can I inspect before paying?', faq1a: 'Yes, inspect quality and size on arrival before handing over payment.',
+      faq2q: 'How long does shipping take?', faq2a: 'Cairo & Giza: 24-48 business hours. Other governorates: 2-4 business days.',
+      faq3q: 'What if the size doesn’t fit?', faq3a: 'Size exchange is available within 48 hours in unworn original condition.',
+      faq4q: 'How are InstaPay/Vodafone Cash verified?', faq4a: 'Details are sent on WhatsApp after confirming stock. Orders are confirmed after actual balance receipt, never screenshot alone.',
+      wishlistTitle: 'Wishlist', ordersTitle: 'My Orders', sizeTitle: 'Size Guide (EU / CM)',
+      followUs: 'Connect With Us', quickLinks: 'Quick Links', paymentNoteTitle: 'Payment Verification Notice',
+      securityFooter: 'Transfers are verified via actual balance check in WhatsApp, never by screenshot alone.'
+    }
+  };
+  const t = (k) => (I18N[state.lang] && I18N[state.lang][k]) || k;
+
+  window.toast = function(msg) {
+    const el = document.getElementById('toast');
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(window.__toastTimer);
+    window.__toastTimer = setTimeout(() => el.classList.remove('show'), 2400);
+  };
+
+  function getProdImg(p, idx = 0) {
+    if (p.images && p.images.length > 0 && p.images[idx]) {
+      return { type: 'img', src: p.images[idx] };
+    }
+    return { type: 'svg', html: window.getSneakerSVG(p.svgPreset || 'j4_black', p.bgMode || 'dark') };
+  }
+
+  function applyThemeAndLang() {
+    document.documentElement.setAttribute('data-theme', state.theme);
+    document.documentElement.setAttribute('lang', state.lang);
+    document.body.setAttribute('dir', state.lang === 'ar' ? 'rtl' : 'ltr');
+    const langBtn = document.getElementById('btn-lang');
+    if (langBtn) langBtn.textContent = state.lang === 'ar' ? 'EN' : 'ع';
+    const themeBtn = document.getElementById('btn-theme');
+    if (themeBtn) themeBtn.textContent = state.theme === 'dark' ? '☀️' : '🌙';
+    localStorage.setItem(STORAGE_KEY_PREF, JSON.stringify({ theme: state.theme, lang: state.lang }));
+  }
+
+  function renderBrandAndSocials() {
+    const cfg = window.STORE_DATA.config || {};
+    const bn = cfg.brandName || 'MAROZZ SNKRZ';
+    document.querySelectorAll('.js-brand-name').forEach(el => el.textContent = bn);
+    document.title = `${bn} | ${state.lang === 'ar' ? 'متجر الكوتشيهات' : 'Sneaker Store'}`;
+    const ann = document.getElementById('announce-bar');
+    if (ann) ann.textContent = state.lang === 'ar' ? (cfg.announcementAr || '') : (cfg.announcementEn || '');
+    const heroDesc = document.getElementById('hero-desc');
+    if (heroDesc) heroDesc.textContent = state.lang === 'ar' ? (cfg.brandTaglineAr || '') : (cfg.brandTaglineEn || '');
+
+    document.querySelectorAll('.js-brand-logo').forEach(box => {
+      if (cfg.logoDataUrl) {
+        box.innerHTML = `<img src="${cfg.logoDataUrl}" alt="${escapeHtml(bn)}">`;
+      } else {
+        box.innerHTML = window.getBrandLogoSVG();
+      }
+    });
+
+    const hv = document.getElementById('hero-visual-box');
+    if (hv) {
+      if (cfg.heroImageUrl) {
+        hv.innerHTML = `<img src="${cfg.heroImageUrl}" alt="${escapeHtml(bn)}"><span class="hero-badge-float">${escapeHtml(bn)} ⚡</span>`;
+      } else {
+        const featured = (window.STORE_DATA.products || []).find(x => x.images && x.images.length > 0) || (window.STORE_DATA.products || [])[0];
+        if (featured && featured.images && featured.images.length > 0) {
+          hv.innerHTML = `<img src="${featured.images[0]}" alt="${escapeHtml(featured.name)}"><span class="hero-badge-float">${escapeHtml(featured.name)}</span>`;
+        } else {
+          hv.innerHTML = `<div class="hero-bolt-bg"></div>${window.getSneakerSVG((featured && featured.svgPreset) || 'j4_fire_red', 'dark')}<span class="hero-badge-float">${escapeHtml(featured ? featured.name : bn)} ⚡</span>`;
+        }
+      }
+    }
+
+    const waClean = window.normalizeEgyptPhone(cfg.whatsappNumber);
+    const waHref = waClean ? `https://wa.me/${waClean}?text=${encodeURIComponent(state.lang === 'ar' ? 'السلام عليكم عايز أستفسر عن موديلات ' + bn : 'Hello, I want to inquire about ' + bn)}` : '#';
+    const waFloat = document.getElementById('wa-float-btn');
+    if (waFloat) {
+      waFloat.href = waHref;
+      waFloat.onclick = (e) => {
+        if (!waClean) { e.preventDefault(); toast(state.lang === 'ar' ? 'لسه رقم الواتساب متضافش في الإعدادات' : 'WhatsApp number not configured yet'); }
+      };
+    }
+
+    // Social row in footer (auto-hides unconfigured links!)
+    const socialRow = document.getElementById('footer-socials');
+    if (socialRow) {
+      const items = [];
+      if (waClean) items.push({ label: 'WhatsApp', href: waHref, icon: '💬' });
+      if (cfg.instagramUrl) items.push({ label: 'Instagram', href: cfg.instagramUrl, icon: '📸' });
+      if (cfg.facebookUrl) items.push({ label: 'Facebook', href: cfg.facebookUrl, icon: '📘' });
+      if (cfg.tiktokUrl) items.push({ label: 'TikTok', href: cfg.tiktokUrl, icon: '🎵' });
+      socialRow.innerHTML = items.length
+        ? items.map(s => `<a class="social-btn" href="${escapeHtml(s.href)}" target="_blank" rel="noopener noreferrer">${s.icon} ${s.label}</a>`).join('')
+        : `<span style="font-size:12px;color:#737373;">${state.lang === 'ar' ? 'أضف روابط السوشيال ميديا ورقم الواتساب من لوحة المالك' : 'Add social & WhatsApp links in Owner Panel'}</span>`;
+    }
+  }
+
+  function renderStaticTranslations() {
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const k = el.getAttribute('data-i18n');
+      if (k === 'heroTitle') el.innerHTML = t(k);
+      else el.textContent = t(k);
+    });
+    document.querySelectorAll('[data-i18n-ph]').forEach(el => {
+      el.setAttribute('placeholder', t(el.getAttribute('data-i18n-ph')));
+    });
+    const stModels = document.getElementById('stat-models');
+    if (stModels) stModels.textContent = (window.STORE_DATA.products || []).length + '+';
+  }
+
+  function populateFilterOptions() {
+    const prods = window.STORE_DATA.products || [];
+    const brands = [...new Set(prods.map(p => p.brand).filter(Boolean))];
+    const sizes = [...new Set(prods.flatMap(p => p.sizes || []))].sort((a,b) => a - b);
+    const bSel = document.getElementById('filter-brand');
+    if (bSel) {
+      bSel.innerHTML = `<option value="all">${t('allBrands')}</option>` + brands.map(b => `<option value="${escapeHtml(b)}">${escapeHtml(b)}</option>`).join('');
+      bSel.value = state.brand;
+    }
+    const sSel = document.getElementById('filter-size');
+    if (sSel) {
+      sSel.innerHTML = `<option value="all">${t('allSizes')}</option>` + sizes.map(s => `<option value="${s}">EU ${s}</option>`).join('');
+      sSel.value = state.size;
+    }
+    const gSel = document.getElementById('co-gov');
+    if (gSel) {
+      const prev = gSel.value;
+      const z = (window.STORE_DATA.config && window.STORE_DATA.config.shippingZones) || { cairoGiza:65, alexCanal:80, delta:85, upperRedSea:100 };
+      gSel.innerHTML = `<option value="">-- ${state.lang === 'ar' ? 'اختر المحافظة' : 'Select Governorate'} --</option>` +
+        GOVS.map(g => `<option value="${escapeHtml(g.nameAr)}" data-zone="${g.zone}">${state.lang === 'ar' ? g.nameAr : g.nameEn} (${z[g.zone]} ${t('egp')})</option>`).join('');
+      if (prev) gSel.value = prev;
+    }
+  }
+
+  function renderProducts() {
+    const grid = document.getElementById('products-grid');
+    if (!grid) return;
+    let list = [...(window.STORE_DATA.products || [])];
+    if (state.category !== 'all') {
+      if (state.category === 'offers') list = list.filter(p => p.oldPrice && p.oldPrice > p.price);
+      else list = list.filter(p => p.category === state.category);
+    }
+    if (state.brand !== 'all') list = list.filter(p => p.brand === state.brand);
+    if (state.size !== 'all') list = list.filter(p => (p.sizes || []).includes(Number(state.size)));
+    if (state.query.trim()) {
+      const q = state.query.trim().toLowerCase();
+      list = list.filter(p => (p.name + ' ' + p.brand + ' ' + (p.descAr || '') + ' ' + (p.descEn || '')).toLowerCase().includes(q));
+    }
+    if (state.sort === 'low') list.sort((a,b) => a.price - b.price);
+    else if (state.sort === 'high') list.sort((a,b) => b.price - a.price);
+    else if (state.sort === 'disc') {
+      const disc = x => (x.oldPrice > x.price ? (x.oldPrice - x.price) / x.oldPrice : 0);
+      list.sort((a,b) => disc(b) - disc(a));
+    }
+
+    if (!list.length) {
+      grid.innerHTML = `<div class="empty-state">${state.lang === 'ar' ? 'مفيش موديلات مطابقة للبحث دلوقتي.' : 'No sneakers match your filters.'}</div>`;
+      return;
+    }
+
+    grid.innerHTML = list.map(p => {
+      const media = getProdImg(p, 0);
+      const discPct = p.oldPrice > p.price ? Math.round((1 - p.price / p.oldPrice) * 100) : 0;
+      const wished = state.wish.includes(p.id);
+      const selSz = state.selectedSizes[p.id];
+      const bgCls = p.bgMode === 'white' ? 'bg-white' : (p.bgMode === 'cover' ? 'bg-cover' : 'bg-dark');
+      const mediaHtml = media.type === 'img'
+        ? `<img src="${media.src}" alt="${escapeHtml(p.name)}" class="${p.bgMode === 'cover' ? '' : 'contain'}" loading="lazy">`
+        : media.html;
+      return `
+        <article class="card">
+          <div class="card-media ${bgCls}" onclick="window.openQV('${escapeHtml(p.id)}')">
+            <div class="card-badges">
+              ${!p.inStock ? `<span class="pill pill-sold">${t('soldOut')}</span>` : ''}
+              ${p.badge ? `<span class="pill ${p.badge.includes('New') ? 'pill-red' : 'pill-dark'}">${escapeHtml(p.badge)}</span>` : ''}
+              ${discPct > 0 ? `<span class="pill pill-red">-${discPct}%</span>` : ''}
+            </div>
+            <button class="wish-btn ${wished ? 'active' : ''}" aria-label="Wishlist" onclick="event.stopPropagation();window.toggleWish('${escapeHtml(p.id)}')">${wished ? '♥' : '♡'}</button>
+            ${mediaHtml}
+          </div>
+          <div class="card-body">
+            <div class="card-brand">${escapeHtml(p.brand)}</div>
+            <h3 class="card-title" onclick="window.openQV('${escapeHtml(p.id)}')">${escapeHtml(p.name)}</h3>
+            <div class="card-price-row">
+              <span class="price-now">${p.price.toLocaleString()} ${t('egp')}</span>
+              ${p.oldPrice > p.price ? `<span class="price-old">${p.oldPrice.toLocaleString()} ${t('egp')}</span>` : ''}
+            </div>
+            <div class="card-sizes">
+              ${(p.sizes || []).slice(0, 7).map(sz => `<button type="button" class="sz-mini ${selSz === sz ? 'active' : ''}" onclick="window.pickCardSize('${escapeHtml(p.id)}', ${sz})">${sz}</button>`).join('')}
+            </div>
+            <div class="card-actions">
+              <button class="btn btn-primary btn-sm" ${!p.inStock ? 'disabled style="opacity:.45;cursor:not-allowed;"' : ''} onclick="window.addCardToCart('${escapeHtml(p.id)}')">${p.inStock ? t('addCart') : t('soldOut')}</button>
+              <button class="icon-btn" style="width:36px;height:36px;" title="View" onclick="window.openQV('${escapeHtml(p.id)}')">👁</button>
+            </div>
+          </div>
+        </article>`;
+    }).join('');
+  }
+
+  function renderReviews() {
+    const box = document.getElementById('reviews-grid');
+    if (!box) return;
+    const revs = window.STORE_DATA.reviews || [];
+    box.innerHTML = revs.map(r => `
+      <div class="review-card">
+        <div class="stars">${'★'.repeat(Math.min(5, Math.max(1, r.rating || 5)))}</div>
+        <p style="font-size:14px;">"${escapeHtml(r.text)}"</p>
+        <div class="review-meta"><strong style="color:var(--text);">${escapeHtml(r.name)}</strong> • ${escapeHtml(r.city)} • ${escapeHtml(r.model || '')}</div>
+      </div>`).join('');
+  }
+
+  function updateCounters() {
+    const cc = document.getElementById('cart-count');
+    if (cc) cc.textContent = state.cart.reduce((s, i) => s + i.qty, 0);
+    const wc = document.getElementById('wish-count');
+    if (wc) wc.textContent = state.wish.length;
+  }
+
+  function calcCartTotals() {
+    const cfg = window.STORE_DATA.config || {};
+    const subtotal = state.cart.reduce((s, i) => s + i.price * i.qty, 0);
+    let discount = 0;
+    if (state.appliedCoupon && cfg.couponCode && state.appliedCoupon.toUpperCase() === cfg.couponCode.toUpperCase()) {
+      discount = Math.round(subtotal * (Number(cfg.couponPercent || 0) / 100));
+    }
+    const gSel = document.getElementById('co-gov');
+    let shipping = 0;
+    if (gSel && gSel.value) {
+      const opt = gSel.options[gSel.selectedIndex];
+      const zone = opt ? opt.getAttribute('data-zone') : 'cairoGiza';
+      const zones = cfg.shippingZones || { cairoGiza:65, alexCanal:80, delta:85, upperRedSea:100 };
+      shipping = subtotal >= Number(cfg.freeShippingThreshold || 999999) ? 0 : Number(zones[zone] || 75);
+    }
+    return { subtotal, discount, shipping, total: Math.max(0, subtotal - discount + shipping) };
+  }
+
+  function renderCart() {
+    const body = document.getElementById('cart-items');
+    if (!body) return;
+    if (!state.cart.length) {
+      body.innerHTML = `<div class="empty-state">${t('emptyCart')}</div>`;
+      document.getElementById('cart-summary').innerHTML = '';
+      return;
+    }
+    body.innerHTML = state.cart.map((item, idx) => {
+      const p = (window.STORE_DATA.products || []).find(x => x.id === item.id) || item;
+      const m = getProdImg(p, 0);
+      return `
+        <div class="cart-item">
+          <div class="cart-thumb">${m.type === 'img' ? `<img src="${m.src}" alt="">` : m.html}</div>
+          <div>
+            <div style="display:flex;justify-content:space-between;gap:6px;">
+              <strong style="font-family:var(--font-en);font-size:14px;">${escapeHtml(item.name)}</strong>
+              <button onclick="window.rmCart(${idx})" style="color:#E10600;font-weight:900;">✕</button>
+            </div>
+            <div style="font-size:12px;color:var(--text-muted);">EU ${item.size} • ${item.price.toLocaleString()} ${t('egp')}</div>
+            <div class="qty-row">
+              <button class="qty-btn" onclick="window.chgQty(${idx}, -1)">-</button>
+              <strong style="font-size:13px;min-width:18px;text-align:center;">${item.qty}</strong>
+              <button class="qty-btn" onclick="window.chgQty(${idx}, 1)">+</button>
+            </div>
+          </div>
+        </div>`;
+    }).join('');
+    const tot = calcCartTotals();
+    const gSel = document.getElementById('co-gov');
+    const shipStr = (!gSel || !gSel.value) ? (state.lang === 'ar' ? 'اختر المحافظة' : 'Select gov') : (tot.shipping === 0 ? t('freeShip') : `${tot.shipping} ${t('egp')}`);
+    document.getElementById('cart-summary').innerHTML = `
+      <div class="summary-line"><span>${t('subtotal')}</span><span>${tot.subtotal.toLocaleString()} ${t('egp')}</span></div>
+      ${tot.discount > 0 ? `<div class="summary-line" style="color:#16A34A;"><span>${t('discount')} (${escapeHtml(state.appliedCoupon)})</span><span>-${tot.discount.toLocaleString()} ${t('egp')}</span></div>` : ''}
+      <div class="summary-line"><span>${t('shipping')}</span><span>${shipStr}</span></div>
+      <div class="summary-line total"><span>${t('grandTotal')}</span><span>${tot.total.toLocaleString()} ${t('egp')}</span></div>
+    `;
+    const payEl = document.getElementById('co-pay');
+    const secBox = document.getElementById('pay-security-note');
+    if (payEl && secBox) {
+      const cfg = window.STORE_DATA.config || {};
+      if (payEl.value === 'instapay') {
+        secBox.style.display = 'block';
+        secBox.innerHTML = `<strong>⚠️ ${t('paymentNoteTitle')}:</strong> ${escapeHtml(state.lang === 'ar' ? cfg.instapayNoteAr : cfg.instapayNoteEn)}`;
+      } else if (payEl.value === 'vodafone_cash') {
+        secBox.style.display = 'block';
+        secBox.innerHTML = `<strong>⚠️ ${t('paymentNoteTitle')}:</strong> ${escapeHtml(state.lang === 'ar' ? cfg.vodafoneCashNoteAr : cfg.vodafoneCashNoteEn)}`;
+      } else {
+        secBox.style.display = 'none';
+      }
+    }
+  }
+
+  function buildOrderText() {
+    const cfg = window.STORE_DATA.config || {};
+    const name = document.getElementById('co-name').value.trim();
+    const phone = document.getElementById('co-phone').value.trim();
+    const gov = document.getElementById('co-gov').value;
+    const addr = document.getElementById('co-addr').value.trim();
+    const payVal = document.getElementById('co-pay').value;
+    const notes = document.getElementById('co-notes').value.trim();
+    const payLabel = payVal === 'instapay' ? 'InstaPay' : (payVal === 'vodafone_cash' ? 'Vodafone Cash' : 'الدفع عند الاستلام (COD)');
+    const tot = calcCartTotals();
+    const lines = [
+      `أوردر جديد من موقع ${cfg.brandName || 'MAROZZ SNKRZ'} ⚡`,
+      '--------------------',
+      ...state.cart.map((i, idx) => `${idx+1}) ${i.name} | مقاس: ${i.size} | كمية: ${i.qty} | ${i.price * i.qty} ج.م`),
+      '--------------------',
+      `إجمالي المنتجات: ${tot.subtotal} ج.م`,
+      tot.discount > 0 ? `الخصم (${state.appliedCoupon}): -${tot.discount} ج.م` : null,
+      `الشحن (${gov}): ${tot.shipping === 0 ? 'مجاني' : tot.shipping + ' ج.م'}`,
+      `الإجمالي النهائي: ${tot.total} ج.م`,
+      `طريقة الدفع: ${payLabel}`,
+      payVal !== 'cod' ? '(التحويل يتم تأكيده بعد مراجعة وصول الرصيد فعلياً)' : null,
+      '--------------------',
+      `الاسم: ${name}`,
+      `الموبايل: ${phone}`,
+      `المحافظة: ${gov}`,
+      `العنوان: ${addr}`,
+      notes ? `ملاحظات: ${notes}` : null
+    ].filter(Boolean);
+    return lines.join('\n');
+  }
+
+  // Global Actions
+  window.toggleWish = (id) => {
+    const i = state.wish.indexOf(id);
+    if (i >= 0) state.wish.splice(i, 1); else state.wish.push(id);
+    localStorage.setItem(STORAGE_KEY_WISH, JSON.stringify(state.wish));
+    updateCounters(); renderProducts();
+  };
+  window.pickCardSize = (id, sz) => { state.selectedSizes[id] = sz; renderProducts(); };
+  window.addToCart = (id, sz) => {
+    const p = (window.STORE_DATA.products || []).find(x => x.id === id);
+    if (!p || !p.inStock) return;
+    if (!sz) { toast(t('pickSizeFirst')); return; }
+    const ex = state.cart.find(c => c.id === id && c.size === sz);
+    if (ex) ex.qty += 1;
+    else state.cart.push({ id: p.id, name: p.name, price: p.price, size: sz, qty: 1 });
+    localStorage.setItem(STORAGE_KEY_CART, JSON.stringify(state.cart));
+    updateCounters(); renderCart(); toast(t('addedToast'));
+  };
+  window.addCardToCart = (id) => {
+    const sz = state.selectedSizes[id];
+    if (!sz) { window.openQV(id); toast(t('pickSizeFirst')); return; }
+    window.addToCart(id, sz);
+  };
+  window.rmCart = (idx) => { state.cart.splice(idx, 1); localStorage.setItem(STORAGE_KEY_CART, JSON.stringify(state.cart)); updateCounters(); renderCart(); };
+  window.chgQty = (idx, d) => {
+    state.cart[idx].qty += d;
+    if (state.cart[idx].qty <= 0) state.cart.splice(idx, 1);
+    localStorage.setItem(STORAGE_KEY_CART, JSON.stringify(state.cart));
+    updateCounters(); renderCart();
+  };
+
+  window.openDrawer = (id) => {
+    document.querySelectorAll('.drawer,.modal').forEach(x => x.classList.remove('open'));
+    document.getElementById('overlay').classList.add('open');
+    document.getElementById(id).classList.add('open');
+    if (id === 'cart-drawer') renderCart();
+  };
+  window.openModal = (id) => {
+    document.querySelectorAll('.drawer,.modal').forEach(x => x.classList.remove('open'));
+    document.getElementById('overlay').classList.add('open');
+    document.getElementById(id).classList.add('open');
+    if (id === 'wish-modal') renderWishlist();
+    if (id === 'orders-modal') renderOrders();
+  };
+  window.closeAllOverlays = () => {
+    document.querySelectorAll('.drawer,.modal,.overlay').forEach(x => x.classList.remove('open'));
+  };
+
+  window.openQV = (id) => {
+    const p = (window.STORE_DATA.products || []).find(x => x.id === id);
+    if (!p) return;
+    state.qvProductId = id; state.qvImgIdx = 0;
+    const renderQV = () => {
+      const m = getProdImg(p, state.qvImgIdx);
+      const selSz = state.selectedSizes[id] || '';
+      const bgCls = p.bgMode === 'white' ? 'bg-white' : (p.bgMode === 'cover' ? 'bg-cover' : '');
+      const thumbs = (p.images && p.images.length > 1)
+        ? `<div class="qv-thumbs">${p.images.map((src, i) => `<div class="qv-thumb ${i === state.qvImgIdx ? 'active' : ''}" onclick="window.__setQvImg(${i})"><img src="${src}" alt=""></div>`).join('')}</div>`
+        : '';
+      const cfg = window.STORE_DATA.config || {};
+      const waClean = window.normalizeEgyptPhone(cfg.whatsappNumber);
+      document.getElementById('qv-content').innerHTML = `
+        <div class="qv-grid">
+          <div>
+            <div class="qv-main-img ${bgCls}" onclick="${m.type === 'img' ? `window.openLightbox(${JSON.stringify(m.src).replace(/"/g, '&quot;')})` : ''}">
+              ${m.type === 'img' ? `<img src="${m.src}" alt="${escapeHtml(p.name)}">` : m.html}
+            </div>
+            ${thumbs}
+          </div>
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            <span class="card-brand">${escapeHtml(p.brand)}</span>
+            <h2 style="font-family:var(--font-en);font-size:28px;line-height:1.1;">${escapeHtml(p.name)}</h2>
+            <div class="card-price-row">
+              <span class="price-now" style="font-size:24px;">${p.price.toLocaleString()} ${t('egp')}</span>
+              ${p.oldPrice > p.price ? `<span class="price-old" style="font-size:16px;">${p.oldPrice.toLocaleString()} ${t('egp')}</span>` : ''}
+            </div>
+            <p style="color:var(--text-muted);font-size:14px;">${escapeHtml(state.lang === 'ar' ? (p.descAr || '') : (p.descEn || ''))}</p>
+            <div>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                <strong style="font-size:13px;">${state.lang === 'ar' ? 'اختر المقاس (EU):' : 'Select Size (EU):'}</strong>
+                <button style="font-size:12px;color:var(--accent);font-weight:800;text-decoration:underline;" onclick="window.openModal('size-modal')">${t('sizeGuide')}</button>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:7px;">
+                ${(p.sizes || []).map(sz => `<button type="button" class="sz-mini ${selSz === sz ? 'active' : ''}" style="min-width:44px;height:38px;font-size:13px;" onclick="window.__pickQvSize(${sz})">${sz}</button>`).join('')}
+              </div>
+            </div>
+            <button class="btn btn-primary" ${!p.inStock ? 'disabled style="opacity:.45;"' : ''} onclick="window.addToCart('${escapeHtml(p.id)}', ${selSz || 0});${selSz ? 'window.openDrawer(\'cart-drawer\')' : ''}">${p.inStock ? t('addCart') : t('soldOut')}</button>
+            <button class="btn btn-wa" onclick="window.__instantWa('${escapeHtml(p.id)}')">💬 ${t('orderNowWa')}</button>
+            ${!waClean ? `<small style="color:var(--text-muted);font-size:11px;">${state.lang === 'ar' ? 'أضف رقم الواتساب من الإعدادات لتفعيل الإرسال المباشر.' : 'Configure WhatsApp number in settings.'}</small>` : ''}
+          </div>
+        </div>`;
+    };
+    window.__setQvImg = (i) => { state.qvImgIdx = i; renderQV(); };
+    window.__pickQvSize = (sz) => { state.selectedSizes[id] = sz; renderQV(); renderProducts(); };
+    window.__instantWa = (pid) => {
+      const pr = (window.STORE_DATA.products || []).find(x => x.id === pid);
+      const sz = state.selectedSizes[pid];
+      if (!sz) { toast(t('pickSizeFirst')); return; }
+      const waClean = window.normalizeEgyptPhone((window.STORE_DATA.config || {}).whatsappNumber);
+      const msg = `السلام عليكم، عايز أطلب موديل ${pr.name} | مقاس: ${sz} | السعر: ${pr.price} ج.م`;
+      if (waClean) window.open(`https://wa.me/${waClean}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+      else { navigator.clipboard?.writeText(msg); toast(t('noWaCfg')); }
+    };
+    renderQV();
+    window.openModal('qv-modal');
+  };
+
+  window.openLightbox = (src) => {
+    document.getElementById('lightbox-img').src = src;
+    document.getElementById('lightbox').classList.add('open');
+  };
+
+  function renderWishlist() {
+    const box = document.getElementById('wish-list-box');
+    const items = (window.STORE_DATA.products || []).filter(p => state.wish.includes(p.id));
+    if (!items.length) { box.innerHTML = `<div class="empty-state">${state.lang === 'ar' ? 'المفضلة فاضية.' : 'No saved items yet.'}</div>`; return; }
+    box.innerHTML = items.map(p => {
+      const m = getProdImg(p, 0);
+      return `<div class="cart-item">
+        <div class="cart-thumb">${m.type === 'img' ? `<img src="${m.src}" alt="">` : m.html}</div>
+        <div style="display:flex;flex-direction:column;gap:4px;">
+          <strong style="font-family:var(--font-en);">${escapeHtml(p.name)}</strong>
+          <span class="price-now">${p.price.toLocaleString()} ${t('egp')}</span>
+          <div style="display:flex;gap:8px;margin-top:4px;">
+            <button class="btn btn-primary btn-sm" onclick="window.openQV('${escapeHtml(p.id)}')">${state.lang === 'ar' ? 'عرض واختيار مقاس' : 'Pick Size'}</button>
+            <button class="btn btn-outline btn-sm" onclick="window.toggleWish('${escapeHtml(p.id)}');window.openModal('wish-modal')">${state.lang === 'ar' ? 'حذف' : 'Remove'}</button>
+          </div>
+        </div>
+      </div>`;
+    }).join('');
+  }
+
+  function renderOrders() {
+    const box = document.getElementById('orders-list-box');
+    if (!state.orders.length) { box.innerHTML = `<div class="empty-state">${state.lang === 'ar' ? 'مفيش طلبات مسجلة على جهازك لسه.' : 'No orders saved on this device yet.'}</div>`; return; }
+    box.innerHTML = state.orders.slice().reverse().map(o => `
+      <div style="border:1px solid var(--border);border-radius:12px;padding:12px;background:var(--bg);">
+        <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--text-muted);margin-bottom:6px;">
+          <strong>#${escapeHtml(o.id)}</strong><span>${escapeHtml(o.date)}</span>
+        </div>
+        <div style="font-size:13px;white-space:pre-line;">${escapeHtml(o.itemsSummary)}</div>
+        <div style="font-weight:900;color:var(--accent);margin-top:6px;">${o.total.toLocaleString()} ${t('egp')} • ${escapeHtml(o.pay)}</div>
+      </div>`).join('');
+  }
+
+  window.renderStorefront = function() {
+    applyThemeAndLang();
+    renderBrandAndSocials();
+    renderStaticTranslations();
+    populateFilterOptions();
+    renderProducts();
+    renderReviews();
+    renderCart();
+    updateCounters();
+  };
+
+  function bindEvents() {
+    document.getElementById('btn-theme')?.addEventListener('click', () => { state.theme = state.theme === 'dark' ? 'light' : 'dark'; applyThemeAndLang(); });
+    document.getElementById('btn-lang')?.addEventListener('click', () => { state.lang = state.lang === 'ar' ? 'en' : 'ar'; window.renderStorefront(); });
+    document.querySelectorAll('.cat-chip').forEach(ch => ch.addEventListener('click', () => {
+      document.querySelectorAll('.cat-chip').forEach(x => x.classList.remove('active'));
+      ch.classList.add('active'); state.category = ch.getAttribute('data-cat'); renderProducts();
+    }));
+    document.getElementById('filter-brand')?.addEventListener('change', e => { state.brand = e.target.value; renderProducts(); });
+    document.getElementById('filter-size')?.addEventListener('change', e => { state.size = e.target.value; renderProducts(); });
+    document.getElementById('filter-sort')?.addEventListener('change', e => { state.sort = e.target.value; renderProducts(); });
+    document.getElementById('search-box')?.addEventListener('input', e => { state.query = e.target.value; renderProducts(); });
+    document.getElementById('co-gov')?.addEventListener('change', renderCart);
+    document.getElementById('co-pay')?.addEventListener('change', renderCart);
+    document.getElementById('apply-coupon')?.addEventListener('click', () => {
+      const code = document.getElementById('coupon-input').value.trim().toUpperCase();
+      const cfg = window.STORE_DATA.config || {};
+      if (code && cfg.couponCode && code === cfg.couponCode.toUpperCase()) {
+        state.appliedCoupon = code; toast(`تم تطبيق خصم ${cfg.couponPercent}% ✓`);
+      } else {
+        state.appliedCoupon = ''; toast(state.lang === 'ar' ? 'كود الخصم غير صحيح' : 'Invalid coupon code');
+      }
+      renderCart();
+    });
+    document.getElementById('btn-wa-checkout')?.addEventListener('click', () => {
+      if (!state.cart.length) { toast(t('emptyCart')); return; }
+      const name = document.getElementById('co-name').value.trim();
+      const phone = document.getElementById('co-phone').value.trim();
+      const gov = document.getElementById('co-gov').value;
+      const addr = document.getElementById('co-addr').value.trim();
+      if (!name || !phone || !gov || !addr) { toast(t('fillReq')); return; }
+      const txt = buildOrderText();
+      const tot = calcCartTotals();
+      state.orders.push({
+        id: 'MZ' + Date.now().toString().slice(-5),
+        date: new Date().toLocaleDateString('ar-EG'),
+        itemsSummary: state.cart.map(i => `${i.name} (EU ${i.size} × ${i.qty})`).join('\n'),
+        total: tot.total,
+        pay: document.getElementById('co-pay').value
+      });
+      localStorage.setItem(STORAGE_KEY_ORDERS, JSON.stringify(state.orders));
+      const waClean = window.normalizeEgyptPhone((window.STORE_DATA.config || {}).whatsappNumber);
+      if (waClean) {
+        window.open(`https://wa.me/${waClean}?text=${encodeURIComponent(txt)}`, '_blank', 'noopener');
+      } else {
+        navigator.clipboard?.writeText(txt);
+        toast(t('noWaCfg'));
+      }
+    });
+    document.getElementById('btn-copy-order')?.addEventListener('click', () => {
+      if (!state.cart.length) { toast(t('emptyCart')); return; }
+      navigator.clipboard?.writeText(buildOrderText()).then(() => toast(t('copied')));
+    });
+    document.querySelectorAll('.faq-q').forEach(btn => btn.addEventListener('click', () => {
+      btn.parentElement.classList.toggle('open');
+    }));
+    document.getElementById('overlay')?.addEventListener('click', window.closeAllOverlays);
+    document.getElementById('lightbox')?.addEventListener('click', e => {
+      if (e.target.id === 'lightbox' || e.target.classList.contains('lightbox-close')) document.getElementById('lightbox').classList.remove('open');
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') { window.closeAllOverlays(); document.getElementById('lightbox').classList.remove('open'); }
+    });
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    window.renderStorefront();
+    bindEvents();
+  });
+})();
+</script>
+</body>
+</html>
